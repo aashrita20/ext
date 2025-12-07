@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration Form</title>
+<style>
+body{
+font-family:Arial;
+background:#eee;
+text-align:center;
+}
+form{
+background:#fff;
+padding:15px;<!DOCTYPE html>
+<html>
+<head>
+<title>Registration Form</title>
+<style>
+body{
+font-family:Arial;
+background:#eee;
+text-align:center;
+}
+form{
+background:#fff;
+padding:15px;
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EVENT REGISTRATION</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        form {
+            width: 320px;
+            margin: 50px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: inline-block;
+            width: 110px;
+            margin-bottom: 8px;
+        }
+
+        input {
+            padding: 5px;
+            margin-bottom: 10px;
+            width: 180px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            background-color: #4CAF50;
+            color: white;
+            font-weight: bold;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <form id="regform">
+        <h2>Event Registration Form</h2>
+
+        <label>Email :</label>
+        <input type="email" id="em" placeholder="dee@gmail.com"><br>
+
+        <label>Password :</label>
+        <input type="password" id="pw" placeholder="12345678"><br>
+
+        <label>Confirm pw :</label>
+        <input type="password" id="cpw" placeholder="12345678"><br><br>
+
+        <!-- type="button" so form doesn't auto-submit -->
+        <button type="button" onclick="register()">Register</button>
+    </form>
+
+    <script>
+        function register() {
+            let email = document.getElementById("em").value;
+            let password = document.getElementById("pw").value;
+            let cpassword = document.getElementById("cpw").value;
+
+            if (email === "" || password === "" || cpassword === "") {
+                alert("Fill all fields!");
+                return false;
+            }
+
+            if (!email.includes("@") || !email.includes(".")) {
+                alert("Invalid email");
+                return false;
+            }
+
+            if (password.length < 8) {
+                alert("Password too short");
+                return false;
+            }
+
+            if (password !== cpassword) {
+                alert("Passwords don't match");
+                return false;
+            }
+
+            alert("Registration successful");
+            return true;
+        }
+    </script>
+</body>
+</html>
